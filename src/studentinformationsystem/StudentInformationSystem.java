@@ -7,6 +7,8 @@ public class StudentInformationSystem {
         System.out.println("STUDENT INFORMATION SYSTEM");
         System.out.println("Name: khadijah");
         System.out.println("Student ID: s88880");
+        System.out.println("Programme: Bachelor of Computer Science");
+        System.out.println("Semester: Semester 1");
 
         int mark1 = 40;
         int mark2 = 45;
